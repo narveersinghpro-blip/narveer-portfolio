@@ -631,7 +631,11 @@
 
 @media (max-width: 40rem) {
   .site-shell {
-    width: min(100% - 2rem, 76rem);
+    width: min(100% - 3rem, 76rem);
+  }
+
+  .site-main {
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .site-header {
@@ -644,19 +648,55 @@
   }
 
   .hero-section {
+    width: 100%;
     min-height: auto;
-    padding-block: 4.25rem;
+    min-width: 0;
+    padding-block: 3.75rem;
+  }
+
+  .hero-copy {
+    min-width: 0;
+  }
+
+  .hero-eyebrow {
+    margin-bottom: 1rem;
+  }
+
+  .hero-section h1 {
+    font-size: clamp(2.8rem, 11vw, 3.5rem);
+    line-height: 1.04;
+  }
+
+  .hero-role {
+    margin-top: 1rem;
+    font-size: clamp(1.2rem, 5vw, 1.5rem);
+  }
+
+  .hero-intro {
+    max-width: 34rem;
+    margin-top: 0.875rem;
+    font-size: 0.975rem;
+    line-height: 1.7;
+  }
+
+  .technology-list {
+    margin-top: 1.5rem;
   }
 
   .hero-actions {
-    align-items: stretch;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.75rem;
+    margin-top: 1.5rem;
   }
 
   .hero-actions .button {
-    flex: 1 1 10rem;
+    width: 100%;
+    min-width: 0;
   }
 
   .hero-art {
+    position: absolute;
     right: -9rem;
     bottom: 2rem;
     width: 18rem;
